@@ -1,7 +1,7 @@
 {
   "name": "xnocards",
   "private": true,
-  "version": "2026-06-18",
+  "version": "2026-07-20",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -12,13 +12,13 @@
     "@tailwindcss/postcss": "^4.1.18",
     "@types/node": "^20.12.12",
     "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^6.0.3",
     "autoprefixer": "^10.4.24",
-    "typescript": "^5.4.5",
-    "vite": "^6.3.5"
+    "typescript": "^5.9.3",
+    "vite": "^8.1.5"
   },
   "dependencies": {
     "@owlbear-rodeo/sdk": "^2.4.0",
-    "@vitejs/plugin-react": "^4.3.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   }
