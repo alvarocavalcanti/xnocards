@@ -10,8 +10,9 @@ export { ID, BROADCAST_CHANNEL };
 
 const isPlugin = new URLSearchParams(window.location.search).has("obrref");
 
-ReactDOM.createRoot(document.getElementById("app")!).render(
+if (import.meta.env.MODE !== "test") { ReactDOM.createRoot(document.getElementById("app")!).render(
   <React.StrictMode>
     {isPlugin ? <PluginGate /> : <Homepage />}
   </React.StrictMode>
 );
+}
