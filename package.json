@@ -18,7 +18,7 @@
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@types/node": "^24.0.0",
-    "@types/react-dom": "^18.3.0",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.0.3",
     "autoprefixer": "^10.4.24",
     "jsdom": "^29.1.1",
@@ -29,6 +29,6 @@
   "dependencies": {
     "@owlbear-rodeo/sdk": "^2.4.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^19.3.1"
   }
 }
